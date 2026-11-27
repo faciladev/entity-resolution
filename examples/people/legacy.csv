@@ -1,0 +1,12 @@
+member_id,first_name,last_name,email,phone,birth_date,zip,updated_at
+M-01,Ruth,Alemu,ruth.alemu@example.org,312-555-1201,04/17/1979,60601,2025-03-02
+M-02,William,Okafor,wokafor@oldmail.example.com,(312) 555-0144,11/02/1985,60614,2024-11-20
+M-03,Mariam,Tesfaye,,773-555-0110,06/12/1981,60657,2025-01-15
+M-04,John,Smith,,,,60601,2023-06-01
+M-05,David,Kim,,630-555-2323,05/25/1980,60137,2025-02-11
+M-06,Sara,Haile,haile.family@example.org,,08/08/1986,60302,2024-09-09
+M-07,Peter,Novak,,708-555-0199,03/04/1964,60402,2023-12-12
+M-08,Grace,Lindqvist,noemail@placeholder.example,,02/14/1990,60201,2025-04-01
+M-09,Isaac,Moreau,imoreau@example.org,,03/22/1988,60657,2024-07-30
+M-10,Helen,Park,,,Spring 1970,60601,2022-05-05
+M-11,John,Smith,,,,60601,2024-02-02

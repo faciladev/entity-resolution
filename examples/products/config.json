@@ -1,0 +1,91 @@
+{
+  "left": {
+    "file": "catalog.csv",
+    "id": "id",
+    "label": "catalog",
+    "created": "created_at",
+    "created_by": "created_by"
+  },
+  "fields": {
+    "sku": {
+      "compare": "code",
+      "column": "sku",
+      "ignore": [
+        "^n/?a$"
+      ]
+    },
+    "name": {
+      "compare": "text",
+      "column": "name"
+    },
+    "brand": {
+      "compare": "text",
+      "column": "brand",
+      "abbreviations": {
+        "co": "company"
+      }
+    },
+    "size": {
+      "compare": "text",
+      "column": "size"
+    },
+    "price": {
+      "compare": "number",
+      "column": "price",
+      "tolerance": 0.05
+    }
+  },
+  "blocking": [
+    "sku",
+    "brand+name~tokens"
+  ],
+  "rules": [
+    {
+      "grade": "A",
+      "decision": "match",
+      "all": {
+        "sku": "exact",
+        "name": [
+          "exact",
+          "close"
+        ]
+      }
+    },
+    {
+      "grade": "B",
+      "decision": "match",
+      "all": {
+        "brand": "exact",
+        "name": "exact",
+        "size": "exact"
+      }
+    },
+    {
+      "grade": "C",
+      "decision": "review",
+      "all": {
+        "brand": "exact",
+        "name": [
+          "exact",
+          "close"
+        ]
+      }
+    },
+    {
+      "grade": "D",
+      "decision": "review",
+      "all": {
+        "sku": "exact",
+        "name": "different"
+      }
+    }
+  ],
+  "double_insert_seconds": 5,
+  "survivorship": {
+    "master": "oldest",
+    "default": "master",
+    "fields": {
+      "name": "most_complete"
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "left": {
+    "file": "legacy.csv",
+    "id": "member_id",
+    "label": "legacy",
+    "updated": "updated_at"
+  },
+  "right": {
+    "file": "crm.csv",
+    "id": "Id",
+    "label": "Salesforce",
+    "updated": "LastModifiedDate"
+  },
+  "fields": {
+    "first": {
+      "compare": "name",
+      "left": "first_name",
+      "right": "FirstName"
+    },
+    "last": {
+      "compare": "name",
+      "left": "last_name",
+      "right": "LastName"
+    },
+    "email": {
+      "compare": "email",
+      "left": "email",
+      "right": "Email",
+      "ignore": [
+        "@placeholder\\.example$"
+      ]
+    },
+    "phone": {
+      "compare": "phone",
+      "left": "phone",
+      "right": "Phone"
+    },
+    "birth": {
+      "compare": "date",
+      "left": "birth_date",
+      "right": "Birthdate"
+    },
+    "zip": {
+      "compare": "postal",
+      "left": "zip",
+      "right": "MailingPostalCode"
+    }
+  },
+  "blocking": [
+    "email",
+    "phone",
+    "last+zip",
+    "last~soundex+first~first3"
+  ],
+  "rules": [
+    {
+      "grade": "X",
+      "decision": "no_match",
+      "all": {
+        "email": "exact",
+        "first": "different"
+      }
+    },
+    {
+      "grade": "A",
+      "decision": "match",
+      "all": {
+        "email": "exact",
+        "first": [
+          "exact",
+          "close"
+        ]
+      }
+    },
+    {
+      "grade": "B",
+      "decision": "match",
+      "all": {
+        "last": [
+          "exact",
+          "close"
+        ],
+        "first": [
+          "exact",
+          "close"
+        ]
+      },
+      "any": {
+        "phone": "exact",
+        "birth": "exact"
+      },
+      "none": {
+        "birth": "different"
+      }
+    },
+    {
+      "grade": "C",
+      "decision": "review",
+      "suggest": "match",
+      "all": {
+        "last": "exact",
+        "first": [
+          "exact",
+          "close"
+        ],
+        "zip": "exact"
+      },
+      "unique": [
+        "first",
+        "last"
+      ],
+      "none": {
+        "birth": "different"
+      }
+    },
+    {
+      "grade": "D",
+      "decision": "review",
+      "all": {
+        "last": "exact",
+        "first": [
+          "exact",
+          "close"
+        ],
+        "zip": "exact"
+      },
+      "none": {
+        "birth": "different"
+      }
+    }
+  ],
+  "survivorship": {
+    "master": "right",
+    "default": "master",
+    "fields": {
+      "email": "most_recent",
+      "phone": "most_complete"
+    }
+  }
+}

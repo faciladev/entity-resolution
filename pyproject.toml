@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entity-resolution"
+version = "0.1.0"
+description = "Match records that share no common id, with explainable grades, human review for anything ambiguous, survivorship rules and an audit trail."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Fasil Hailu" }]
+keywords = ["entity resolution", "record linkage", "deduplication", "data quality", "salesforce"]
+dependencies = []
+
+[project.scripts]
+entityres = "entityres.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/faciladev/entity-resolution"
+
+[tool.setuptools.packages.find]
+where = ["src"]

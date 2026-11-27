@@ -1,0 +1,15 @@
+id,sku,name,brand,size,price,created_at,created_by
+PR-001,WB-750-SS,Stainless Steel Water Bottle 750ml,Riverline,750ml,24.00,2024-02-01T09:00:00Z,mlee
+PR-002,wb750ss,"Water Bottle, Stainless Steel - 750 ml",Riverline,750 ml,23.99,2025-06-10T14:22:05Z,jsmith
+PR-003,TB-200,Bamboo Toothbrush 4-Pack,Greenleaf,4 pack,8.50,2025-09-03T11:15:42Z,import-bot
+PR-004,TB-200,Bamboo Toothbrush 4-Pack,Greenleaf,4 pack,8.50,2025-09-03T11:15:43Z,import-bot
+PR-005,MUG-12,Ceramic Mug 12oz,Hearth & Co,12oz,14.00,2023-05-01T10:00:00Z,mlee
+PR-006,MUG-12,Ceramic Mug 12 oz Blue,Hearth and Company,12oz,14.00,2024-08-19T16:30:00Z,jsmith
+PR-007,MUG-12-BL,Blue Ceramic Mug 12oz,Hearth & Co,12oz,15.00,2025-01-07T08:45:00Z,jsmith
+PR-008,KT-100,Bamboo Cutting Board,Greenleaf,,19.00,2023-03-03T09:00:00Z,mlee
+PR-009,KT-100,Silicone Spatula,Greenleaf,,9.00,2025-10-10T10:10:10Z,jsmith
+PR-010,LMP-2041,LED Desk Lamp,Brightway,,39.00,2024-04-04T12:00:00Z,mlee
+PR-011,LMP-2014,LED Desk Lamp,Brightway,,39.00,2025-11-11T09:30:00Z,jsmith
+PR-012,N/A,Canvas Tote Bag,Riverline,,12.00,2024-01-15T10:00:00Z,mlee
+PR-013,N/A,Beeswax Food Wraps 3-Pack,Greenleaf,3 pack,16.00,2024-01-15T10:05:00Z,mlee
+PR-014,N/A,Glass Storage Jar 1L,Hearth & Co,1l,11.00,2024-01-15T10:10:00Z,mlee
