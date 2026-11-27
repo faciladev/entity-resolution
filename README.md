@@ -1,5 +1,7 @@
 # entity-resolution
 
+[![tests](https://github.com/faciladev/entity-resolution/actions/workflows/test.yml/badge.svg)](https://github.com/faciladev/entity-resolution/actions/workflows/test.yml)
+
 Match records that share no common id: a legacy system against Salesforce, two CRMs after a
 merger, or one product catalog against itself.
 
